@@ -47,6 +47,48 @@ window.RESET={
    ]
   ],
   "note": "12月26日のやりとり。まだ正式な予告ではありません。",
-  "url": "https://x.com/thsottiaux/status/2136714611739308541"
+  "url": "https://x.com/thsottiaux/status/2136714611739308541",
+  "en": {
+   "title": "Every day from tomorrow?",
+   "talk": [
+    [
+     "Tibo",
+     "How about I reset every single day for a few days.",
+     1
+    ],
+    [
+     "Someone",
+     "This proposal is very good, although I know you are joking.",
+     0
+    ],
+    [
+     "Tibo",
+     "Watch me",
+     1
+    ]
+   ],
+   "note": "From December 26. Not an official announcement yet."
+  },
+  "zh": {
+   "title": "明天开始，天天重置？",
+   "talk": [
+    [
+     "Tibo",
+     "How about I reset every single day for a few days.\n（我连着几天每天都重置，怎么样？）",
+     1
+    ],
+    [
+     "网友",
+     "这个提议很好，不过我知道你在开玩笑。（译自英语）",
+     0
+    ],
+    [
+     "Tibo",
+     "Watch me（等着瞧）",
+     1
+    ]
+   ],
+   "note": "12月26日的对话，还不是正式预告。"
+  }
  }
 };
