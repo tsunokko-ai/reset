@@ -1,11 +1,11 @@
 window.RESET={
- "checked": "2026-12-27T09:40:33+09:00",
- "next": {
-  "by": "2026-12-27T09:00:00+09:00",
-  "said": "Second reset landing tomorrow by 4pm PST.",
-  "url": "https://x.com/thsottiaux/status/2136595292728484104"
- },
+ "checked": "2026-12-27T10:40:38+09:00",
+ "next": null,
  "done": [
+  {
+   "at": "2026-12-27T10:20:00+09:00",
+   "url": "https://x.com/thsottiaux/status/2136995607223169235"
+  },
   {
    "at": "2026-12-26T07:49:00+09:00",
    "url": "https://x.com/thsottiaux/status/2136595292728484104"
