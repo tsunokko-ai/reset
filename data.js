@@ -1,5 +1,5 @@
 window.RESET={
- "checked": "2026-12-27T17:42:56+09:00",
+ "checked": "2026-12-27T18:39:58+09:00",
  "next": null,
  "done": [
   {
