@@ -1,5 +1,5 @@
 window.RESET={
- "checked": "2026-12-27T08:40:33+09:00",
+ "checked": "2026-12-27T09:40:33+09:00",
  "next": {
   "by": "2026-12-27T09:00:00+09:00",
   "said": "Second reset landing tomorrow by 4pm PST.",
