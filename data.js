@@ -1,6 +1,10 @@
 window.RESET={
- "checked": "2026-12-27T18:39:58+09:00",
- "next": null,
+ "checked": "2026-12-27T18:42:39+09:00",
+ "next": {
+  "by": "2026-12-28T09:00:00+09:00",
+  "said": "Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+  "url": "https://x.com/thsottiaux/status/2136995950824673692"
+ },
  "done": [
   {
    "at": "2026-12-27T10:20:00+09:00",
