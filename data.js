@@ -1,11 +1,15 @@
 window.RESET={
- "checked": "2026-12-29T07:40:50+09:00",
+ "checked": "2026-12-29T08:40:58+09:00",
  "next": {
-  "by": "2026-12-28T09:00:00+09:00",
-  "said": "Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-  "url": "https://x.com/thsottiaux/status/2136995950824673692"
+  "by": "2026-12-29T09:00:00+09:00",
+  "said": "we're going to stick to the script and ship a reset by 4pm PST.",
+  "url": "https://x.com/thsottiaux/status/2137685978311720999"
  },
  "done": [
+  {
+   "by": "2026-12-28T09:00:00+09:00",
+   "url": "https://x.com/thsottiaux/status/2136995950824673692"
+  },
   {
    "at": "2026-12-27T10:20:00+09:00",
    "url": "https://x.com/thsottiaux/status/2136995607223169235"
