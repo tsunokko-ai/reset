@@ -1,11 +1,15 @@
 window.RESET={
- "checked": "2026-12-29T09:40:28+09:00",
+ "checked": "2026-12-29T10:40:47+09:00",
  "next": {
-  "by": "2026-12-29T09:00:00+09:00",
-  "said": "we're going to stick to the script and ship a reset by 4pm PST.",
-  "url": "https://x.com/thsottiaux/status/2137685978311720999"
+  "by": "2026-12-30T16:59:00+09:00",
+  "said": "We will reset again tomorrow",
+  "url": "https://x.com/thsottiaux/status/2137714741552595054"
  },
  "done": [
+  {
+   "by": "2026-12-29T09:00:00+09:00",
+   "url": "https://x.com/thsottiaux/status/2137685978311720999"
+  },
   {
    "by": "2026-12-28T09:00:00+09:00",
    "url": "https://x.com/thsottiaux/status/2136995950824673692"
@@ -35,68 +39,5 @@ window.RESET={
    "url": "https://x.com/thsottiaux/status/2127987172976529572"
   }
  ],
- "hint": {
-  "title": "明日からも、来るかも？",
-  "talk": [
-   [
-    "Tibo氏",
-    "How about I reset every single day for a few days.\n（数日のあいだ、毎日リセットするのはどう？）",
-    1
-   ],
-   [
-    "ある人",
-    "いい提案だね。冗談だって分かってるけど。（英語を訳したもの）",
-    0
-   ],
-   [
-    "Tibo氏",
-    "Watch me（見てて）",
-    1
-   ]
-  ],
-  "note": "12月26日のやりとり。まだ正式な予告ではありません。",
-  "url": "https://x.com/thsottiaux/status/2136714611739308541",
-  "en": {
-   "title": "Every day from tomorrow?",
-   "talk": [
-    [
-     "Tibo",
-     "How about I reset every single day for a few days.",
-     1
-    ],
-    [
-     "Someone",
-     "This proposal is very good, although I know you are joking.",
-     0
-    ],
-    [
-     "Tibo",
-     "Watch me",
-     1
-    ]
-   ],
-   "note": "From December 26. Not an official announcement yet."
-  },
-  "zh": {
-   "title": "明天开始，天天重置？",
-   "talk": [
-    [
-     "Tibo",
-     "How about I reset every single day for a few days.\n（我连着几天每天都重置，怎么样？）",
-     1
-    ],
-    [
-     "网友",
-     "这个提议很好，不过我知道你在开玩笑。（译自英语）",
-     0
-    ],
-    [
-     "Tibo",
-     "Watch me（等着瞧）",
-     1
-    ]
-   ],
-   "note": "12月26日的对话，还不是正式预告。"
-  }
- }
+ "hint": null
 };
