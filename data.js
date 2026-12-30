@@ -1,9 +1,9 @@
 window.RESET={
- "checked": "2026-12-30T09:40:32+09:00",
+ "checked": "2026-12-30T10:40:45+09:00",
  "next": {
-  "by": "2026-12-30T16:59:00+09:00",
-  "said": "We will reset again tomorrow",
-  "url": "https://x.com/thsottiaux/status/2137714741552595054"
+  "by": "2026-12-30T11:00:00+09:00",
+  "said": "We're going, will be propagated by 6pm PST.",
+  "url": "https://x.com/thsottiaux/status/2138086935554113935"
  },
  "done": [
   {
