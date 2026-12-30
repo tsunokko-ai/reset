@@ -1,5 +1,5 @@
 window.RESET={
- "checked": "2026-12-30T21:40:06+09:00",
+ "checked": "2026-12-30T22:40:08+09:00",
  "next": {
   "by": "2026-12-30T11:00:00+09:00",
   "said": "We're going, will be propagated by 6pm PST.",
