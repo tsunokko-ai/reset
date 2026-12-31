@@ -1,9 +1,9 @@
 window.RESET={
- "checked": "2027-01-01T06:41:23+09:00",
+ "checked": "2027-01-01T07:41:43+09:00",
  "next": {
-  "by": "2027-01-01T16:59:00+09:00",
-  "said": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
-  "url": "https://x.com/thsottiaux/status/2138488687654748540"
+  "by": "2027-01-01T10:00:00+09:00",
+  "said": "5pm PST",
+  "url": "https://x.com/thsottiaux/status/2138759663550452084"
  },
  "done": [
   {
