@@ -1,5 +1,5 @@
 window.RESET={
- "checked": "2026-12-31T13:41:17+09:00",
+ "checked": "2026-12-31T14:40:46+09:00",
  "next": {
   "by": "2027-01-01T16:59:00+09:00",
   "said": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
