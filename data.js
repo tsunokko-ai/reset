@@ -1,11 +1,11 @@
 window.RESET={
- "checked": "2027-01-01T09:41:23+09:00",
- "next": {
-  "by": "2027-01-01T10:00:00+09:00",
-  "said": "5pm PST",
-  "url": "https://x.com/thsottiaux/status/2138759663550452084"
- },
+ "checked": "2027-01-01T10:41:47+09:00",
+ "next": null,
  "done": [
+  {
+   "at": "2027-01-01T10:10:00+09:00",
+   "url": "https://x.com/thsottiaux/status/2138805081932001443"
+  },
   {
    "by": "2026-12-30T11:00:00+09:00",
    "url": "https://x.com/thsottiaux/status/2138086935554113935"
